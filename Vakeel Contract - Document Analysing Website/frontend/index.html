@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vakeel Contracts</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="rail">
+      <h1>Vakeel<span>Contracts</span></h1>
+      <p class="tag">AI contract review for Indian law, powered by Gemini.</p>
+
+      <label id="drop" class="drop" tabindex="0">
+        <input id="file" type="file" accept=".pdf,.txt" hidden>
+        <b>Upload a contract</b>
+        <span>PDF or TXT, up to 10 MB. Drop it here or click.</span>
+      </label>
+
+      <h2>Your contracts</h2>
+      <ul id="list" class="list"></ul>
+      <p id="list-empty" class="muted" hidden>Nothing uploaded yet.</p>
+    </aside>
+
+    <main class="main" aria-live="polite">
+      <p id="banner" class="banner" role="alert" hidden></p>
+      <section id="welcome" class="welcome">
+        <h2>Know what you're signing.</h2>
+        <p>Upload an NDA, service agreement or employment contract. Vakeel summarises it, explains the key clauses in plain language and flags the risks.</p>
+      </section>
+      <section id="report" hidden></section>
+    </main>
+  </div>
+  <script src="/static/app.js"></script>
+</body>
+</html>
