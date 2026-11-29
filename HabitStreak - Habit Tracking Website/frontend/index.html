@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HabitStreak</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="inner">
+      <div>
+        <p class="logo">HabitStreak</p>
+        <h1 id="date"></h1>
+        <p id="sub" class="sub"></p>
+      </div>
+      <div id="ring" class="ring" role="img"></div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <form id="form" class="add">
+      <input id="emoji" class="emoji" value="✅" maxlength="4" aria-label="Emoji">
+      <input id="name" placeholder="New habit, e.g. Read 20 pages" required maxlength="60" aria-label="Habit name">
+      <button class="btn" type="submit">Add habit</button>
+    </form>
+    <p id="banner" class="banner" role="alert" hidden></p>
+    <section id="list" class="list"></section>
+    <p id="empty" class="empty" hidden>No habits yet. Add your first one above and tick it off every day.</p>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>
